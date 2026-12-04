@@ -56,3 +56,82 @@ header {
     text-align: center;
     padding: 100px 15px 0;
 }
+header p {
+    font-size: 36px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+header h1 {
+    font-family: Montserrat, sand-serif;
+    font-size: 65px;
+    margin-bottom: 50px;
+}
+.button {
+    background: #ffc800;
+    color: white;
+    padding: 22px 40px;
+    border-radius: 5px;
+    font-family: Montserrat, sand-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+/* SERVICES */
+#services {
+    padding: 100px 0;
+    text-align: center;
+}
+h2, h3 {
+    font-family: Montserrat, sans-serif;
+}
+h2 {
+    font-size: 40px;
+}
+.subtitle {
+    color: #6c757d;
+    font-style: italic;
+    margin: 15px 0 70px;
+}
+.services {
+    display: flex;
+    gap: 30px;
+}
+.service {
+    flex: 1;
+}
+.ican {
+    background: #ffc800;
+    color: white;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    margin: 0 auto 25px;
+}
+.service h3 {
+    font-size: 24px;
+    margin-bottom 15px;
+}
+.service p {
+    color: #6c757d;
+    line-height: 1.7;
+}
+@media (max-width: 768px) {
+    .navbar, .menu {
+        flex-direction: column;
+        gap: 15px
+    }
+    header h1 {
+        font-size: 38px;
+    }
+    header p {
+        font-size: 25px;
+    }
+    .services {
+        flex-direction: column;
+        gap: 50px;
+    }
+}
