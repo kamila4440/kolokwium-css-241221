@@ -15,7 +15,7 @@ body {
 nav {
     background: #212529;
     padding: 25px 0;
-    poition: absolute;
+    position: absolute;
     width: 100%;
     top: 0;
 
@@ -113,7 +113,7 @@ h2 {
 }
 .service h3 {
     font-size: 24px;
-    margin-bottom 15px;
+    margin-bottom: 15px;
 }
 .service p {
     color: #6c757d;
