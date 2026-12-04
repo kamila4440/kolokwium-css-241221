@@ -11,3 +11,48 @@ body {
     margin: auto;
     padding: 0 15px;
 }
+/* NAVBAR */
+nav {
+    background: #212529;
+    padding: 25px 0;
+    poition: absolute;
+    width: 100%;
+    top: 0;
+
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    color: #ffc800;
+    font-family: cursive;
+    font-size: 25px;
+    text-decoration: none;
+}
+.menu {
+    display: flex;
+    gap: 30px;
+}
+.menu a {
+    color: white;
+    font-family: Montserrat, sand-serif;
+    font-size: 14px;
+    text-decoration: none;
+}
+.menu a:hover {
+    color: #ffc800;
+}
+/* HEADER */
+header {
+    height: 750px;
+    background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url("https://startbootstrap.github.io/startbootstrap-agency/assets/img/header-bg.jpg") center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 100px 15px 0;
+}
